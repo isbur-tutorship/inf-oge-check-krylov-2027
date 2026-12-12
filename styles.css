@@ -61,6 +61,10 @@ h1 {
   padding: 0.9rem 0.9rem 0.3rem;
 }
 
+.card + .card {
+  margin-top: 0.85rem;
+}
+
 .field {
   display: flex;
   flex-direction: column;

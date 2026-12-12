@@ -15,9 +15,14 @@ form.addEventListener('submit', (event) => {
   for (let task = 1; task <= 12; task += 1) {
     answers.push(document.getElementById('task-' + task).value);
   }
+  const task14 = [
+    document.getElementById('task-14-1').value,
+    document.getElementById('task-14-2').value,
+    document.getElementById('task-14-3').value,
+  ];
 
   try {
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ variant, answers }));
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ variant, answers, task14 }));
   } catch (error) {
     formError.hidden = false;
     return;
