@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ОГЭ информатика — ввод ответов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">ОГЭ · Информатика · Крылов 2027</p>
+    <h1>Часть 1. Ввод ответов</h1>
+    <p class="lead">Выберите вариант и заполните задания 1–12. Регистр и пробелы не учитываются, буквы Ё и Е равнозначны. Проверка откроется сразу после отправки.</p>
+    <form id="answer-form" autocomplete="off">
+      <label class="field">
+        Вариант
+        <select id="variant" required>
+          <option value="" selected disabled>Выберите вариант</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+          <option value="12">12</option>
+          <option value="13">13</option>
+          <option value="14">14</option>
+          <option value="15">15</option>
+          <option value="16">16</option>
+          <option value="17">17</option>
+          <option value="18">18</option>
+          <option value="19">19</option>
+          <option value="20">20</option>
+        </select>
+      </label>
+      <div class="card">
+        <label class="field">Задание 1<input id="task-1" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 2<input id="task-2" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 3<input id="task-3" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 4<input id="task-4" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 5<input id="task-5" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 6<input id="task-6" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 7<input id="task-7" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 8<input id="task-8" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 9<input id="task-9" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 10<input id="task-10" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 11<input id="task-11" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+        <label class="field">Задание 12<input id="task-12" type="text" maxlength="200" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+      </div>
+      <div class="submit-bar">
+        <button type="submit">Проверить</button>
+        <p id="form-error" class="form-error" hidden>Не удалось перейти к проверке: браузер не сохранил ответы.</p>
+      </div>
+    </form>
+    <noscript><p>Для проверки нужен JavaScript.</p></noscript>
+  </main>
+  <script src="entry.js"></script>
+</body>
+</html>

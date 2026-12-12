@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка ответов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">ОГЭ · Информатика · Крылов 2027</p>
+    <section id="pending" hidden>
+      <h1>Проверяем ответы…</h1>
+    </section>
+    <section id="unavailable" hidden>
+      <h1>Проверка недоступна</h1>
+      <p id="unavailable-text" class="lead">Проверка доступна только сразу после ввода ответов.</p>
+      <a class="button" href="index.html">Вернуться к вводу</a>
+    </section>
+    <section id="result" hidden>
+      <h1>Результат</h1>
+      <p class="note">Вариант <span id="variant-label"></span></p>
+      <p id="score" class="score" aria-live="polite"></p>
+      <ol id="answers" class="answers"></ol>
+      <a class="button" href="index.html">Ввести ответы ещё раз</a>
+    </section>
+    <noscript>
+      <h1>Проверка недоступна</h1>
+      <p>Для проверки нужен JavaScript.</p>
+    </noscript>
+  </main>
+  <script src="hashes.js"></script>
+  <script src="sha256.js"></script>
+  <script src="check.js"></script>
+</body>
+</html>
